@@ -1,12 +1,62 @@
 # Recent
 
-Latest 461 problems.
+Latest 487 problems.
 Selection rule: all problems added within 30 days of the latest addition, or the latest 100 problems, whichever is larger.
 
 This public list is generated from the full repository and includes only the addition date, problem ID, and problem title.
 Difficulty ratings, favorite ratings, solution tags, and links to solution notes are omitted.
 The complete list is available only in the full repository for eligible paid sponsors.
 
+- 2026-11-28 `codeforces/135/e`: E. Weak Subsequence
+- 2026-11-28 `codeforces/135/d`: D. Cycle
+- 2026-11-28 `codeforces/135/c`: C. Zero-One
+- 2026-11-28 `codeforces/135/b`: B. Rectangle and Square
+- 2026-11-28 `codeforces/135/a`: A. Replacement
+- 2026-11-28 `atcoder/game-24/game_d`: D - Parallel Nim
+- 2026-11-28 `atcoder/game-24/game_c`: C - Domino in Tetromino 1
+- 2026-11-28 `atcoder/game-24/game_b`: B - Chocolate
+- 2026-11-28 `atcoder/game-24/game_a`: A - Nim
+- 2026-11-28 `atcoder/awc0017/e`: E - 配送ルートの最適化
+- 2026-11-28 `atcoder/awc0017/d`: D - チームビルディング
+- 2026-11-28 `atcoder/awc0017/c`: C - 花壇の同色チェック
+- 2026-11-28 `atcoder/awc0017/b`: B - 街灯の明るさ
+- 2026-11-28 `atcoder/awc0017/a`: A - 本棚の整理
+- 2026-11-28 `atcoder/awc0016/e`: E - 観光ツアーの最適ルート
+- 2026-11-28 `atcoder/awc0016/d`: D - 荷物運びの道
+- 2026-11-28 `atcoder/awc0016/c`: C - お土産選び
+- 2026-11-28 `atcoder/abc486/g`: G - Automaton Testing
+- 2026-11-28 `atcoder/abc486/f`: F - Increasing Diversity
+- 2026-11-28 `atcoder/abc486/e`: E - Increasing Walk
+- 2026-11-28 `atcoder/abc486/d`: D - Monsters
+- 2026-11-28 `atcoder/abc486/c`: C - Skip Lighting
+- 2026-11-28 `atcoder/abc486/b`: B - Player Substitution
+- 2026-11-28 `atcoder/abc486/a`: A - Phonetic Alphabet
+- 2026-11-28 `atcoder/abc456/g`: G - Count Holidays
+- 2026-11-28 `atcoder/abc456/f`: F - Plan Holidays
+- 2026-11-28 `atcoder/abc456/e`: E - Endless Holidays
+- 2026-11-28 `atcoder/abc456/d`: D - Not Adjacent 2
+- 2026-11-28 `atcoder/abc456/c`: C - Not Adjacent
+- 2026-11-28 `atcoder/abc456/b`: B - 456
+- 2026-11-28 `atcoder/abc456/a`: A - Dice
+- 2026-11-27 `atcoder/awc0016/b`: B - 試験対策
+- 2026-11-27 `atcoder/awc0016/a`: A - 予算オーバー
+- 2026-11-27 `atcoder/awc0015/e`: E - 花の種類を数えよう
+- 2026-11-27 `atcoder/awc0015/d`: D - アルバイトのシフト割り当て
+- 2026-11-27 `atcoder/awc0015/c`: C - 対戦カードの組み合わせ
+- 2026-11-27 `atcoder/awc0015/b`: B - 最初のアラート
+- 2026-11-27 `atcoder/awc0015/a`: A - 内積の計算
+- 2026-11-27 `atcoder/abc440/g`: G - Haunted House
+- 2026-11-27 `atcoder/abc440/f`: F - Egoism
+- 2026-11-27 `atcoder/abc440/e`: E - Cookies
+- 2026-11-27 `atcoder/abc440/d`: D - Forbidden List 2
+- 2026-11-27 `atcoder/abc440/c`: C - Striped Horse
+- 2026-11-27 `atcoder/abc440/b`: B - Trifecta
+- 2026-11-27 `atcoder/abc440/a`: A - Octave
+- 2026-11-25 `atcoder/awc0014/e`: E - 花壇の水やり管理
+- 2026-11-25 `atcoder/awc0014/d`: D - 往復配達
+- 2026-11-25 `atcoder/awc0014/c`: C - 終電に間に合え！
+- 2026-11-25 `atcoder/awc0014/b`: B - マラソン大会
+- 2026-11-25 `atcoder/awc0014/a`: A - 荷物の積載
 - 2026-11-24 `codeforces/348/e`: E. Pilgrims
 - 2026-11-24 `codeforces/348/d`: D. Turtles
 - 2026-11-24 `codeforces/348/c`: C. Subset Sums
@@ -40,6 +90,11 @@ The complete list is available only in the full repository for eligible paid spo
 - 2026-11-24 `atcoder/awc0206/c`: C - 電子すごろく
 - 2026-11-24 `atcoder/awc0206/b`: B - 式場の空席
 - 2026-11-24 `atcoder/awc0206/a`: A - ボウリングの記録
+- 2026-11-24 `atcoder/awc0013/e`: E - アルバイトのシフト割り当て
+- 2026-11-24 `atcoder/awc0013/d`: D - 都市間の距離
+- 2026-11-24 `atcoder/awc0013/c`: C - トーナメント戦の最適組み合わせ
+- 2026-11-24 `atcoder/awc0013/b`: B - 友達関係の調査
+- 2026-11-24 `atcoder/awc0013/a`: A - 目標スコアへの道
 - 2026-11-24 `atcoder/awc0012/e`: E - 石渡りゲーム
 - 2026-11-24 `atcoder/awc0012/d`: D - 迷路からの脱出
 - 2026-11-24 `atcoder/awc0012/c`: C - チーム編成
@@ -439,32 +494,3 @@ The complete list is available only in the full repository for eligible paid spo
 - 2026-10-30 `atcoder/abc383/c`: C - Humidifier 3
 - 2026-10-30 `atcoder/abc383/b`: B - Humidifier 2
 - 2026-10-30 `atcoder/abc383/a`: A - Humidifier 1
-- 2026-10-29 `codeforces/1425/i`: I. Impressive Harvesting of The Orchard
-- 2026-10-29 `codeforces/1425/f`: F. Flamingoes of Mystery
-- 2026-10-29 `codeforces/1425/e`: E. Excitation of Atoms
-- 2026-10-29 `codeforces/1425/d`: D. Danger of Mad Snakes
-- 2026-10-29 `codeforces/1425/c`: C. Captain of Knights
-- 2026-10-29 `codeforces/1425/b`: B. Blue and Red of Our Faculty!
-- 2026-10-29 `codeforces/1425/a`: A. Arena of Greed
-- 2026-10-27 `codeforces/2272/g`: G. Ranges
-- 2026-10-27 `codeforces/2272/f`: F. Tree Reduction Game
-- 2026-10-27 `codeforces/2272/e`: E. Memory Cell Interception
-- 2026-10-27 `codeforces/2272/d`: D. Connecting the Conflicts
-- 2026-10-27 `codeforces/2272/c`: C. Yet Another Black Cell Problem
-- 2026-10-27 `codeforces/2272/b`: B. Frogs Jump
-- 2026-10-27 `codeforces/2272/a`: A. Maximize One MEX
-- 2026-10-26 `tlx/inc-2026-mirror/f`: F. The Wedding of the Fox
-- 2026-10-26 `tlx/inc-2026-mirror/e`: E. Wunkus
-- 2026-10-26 `tlx/inc-2026-mirror/d`: D. Deliberating Independence
-- 2026-10-26 `tlx/inc-2026-mirror/c`: C. 3-A. Nihilation
-- 2026-10-26 `tlx/inc-2026-mirror/b`: B. Skysplitter
-- 2026-10-26 `tlx/inc-2026-mirror/a`: A. Call for Tasks
-- 2026-10-26 `qoj/4593/20063`: M. Melodiniq
-- 2026-10-26 `qoj/4593/20060`: J. Journey
-- 2026-10-26 `qoj/4593/20058`: H. Hydra
-- 2026-10-26 `qoj/4593/20053`: C. Cryptarithm
-- 2026-10-26 `codeforces/280/e`: E. Sequence Transformation
-- 2026-10-26 `codeforces/280/d`: D. k-Maximum Subsequence Sum
-- 2026-10-26 `codeforces/280/c`: C. Game on Tree
-- 2026-10-26 `codeforces/280/b`: B. Maximum Xor Secondary
-- 2026-10-26 `codeforces/280/a`: A. Rectangle Puzzle
