@@ -1,12 +1,32 @@
 # Recent
 
-Latest 487 problems.
+Latest 475 problems.
 Selection rule: all problems added within 30 days of the latest addition, or the latest 100 problems, whichever is larger.
 
 This public list is generated from the full repository and includes only the addition date, problem ID, and problem title.
 Difficulty ratings, favorite ratings, solution tags, and links to solution notes are omitted.
 The complete list is available only in the full repository for eligible paid sponsors.
 
+- 2026-11-29 `atcoder/ycpc2026/j`: J - 숫자 슬라임
+- 2026-11-29 `atcoder/ycpc2026/i`: I - 수열과 쿼리
+- 2026-11-29 `atcoder/ycpc2026/h`: H - 쌀 도둑
+- 2026-11-29 `atcoder/ycpc2026/g`: G - 마지막 변론
+- 2026-11-29 `atcoder/ycpc2026/f`: F - 정렬수의 합
+- 2026-11-29 `atcoder/ycpc2026/e`: E - 벼락치기 고수가 될 거야!
+- 2026-11-29 `atcoder/ycpc2026/d`: D - 매직 덱
+- 2026-11-29 `atcoder/ycpc2026/c`: C - 마지막 치팅
+- 2026-11-29 `atcoder/ycpc2026/b`: B - X XOR XZ
+- 2026-11-29 `atcoder/ycpc2026/a`: A - Good Bye, A527!
+- 2026-11-29 `atcoder/awc0019/e`: E - 荷物の積み込み
+- 2026-11-29 `atcoder/awc0019/d`: D - 植物園の保全計画
+- 2026-11-29 `atcoder/awc0019/c`: C - 連続カード分け
+- 2026-11-29 `atcoder/awc0019/b`: B - 元気な応援メッセージ
+- 2026-11-29 `atcoder/awc0019/a`: A - 合格者数
+- 2026-11-29 `atcoder/awc0018/e`: E - 山頂コレクション
+- 2026-11-29 `atcoder/awc0018/d`: D - お買い物上手
+- 2026-11-29 `atcoder/awc0018/c`: C - 文字の一括変換
+- 2026-11-29 `atcoder/awc0018/b`: B - 教室の割り当て
+- 2026-11-29 `atcoder/awc0018/a`: A - 往復パトロール
 - 2026-11-28 `codeforces/135/e`: E. Weak Subsequence
 - 2026-11-28 `codeforces/135/d`: D. Cycle
 - 2026-11-28 `codeforces/135/c`: C. Zero-One
@@ -462,35 +482,3 @@ The complete list is available only in the full repository for eligible paid spo
 - 2026-11-01 `atcoder/nupc2024/a`: A - Equalization
 - 2026-10-31 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_r`: R - Maximum Water Flow
 - 2026-10-31 `atcoder/abc457/g`: G - Catch All Apples
-- 2026-10-30 `atcoder/tupc2022/g`: G - All Pairs
-- 2026-10-30 `atcoder/tupc2022/f`: F - Block Rotation
-- 2026-10-30 `atcoder/tupc2022/e`: E - 00-11 Rotation
-- 2026-10-30 `atcoder/tupc2022/d`: D - Zeta Sum
-- 2026-10-30 `atcoder/tupc2022/c`: C - Flip Grid
-- 2026-10-30 `atcoder/tupc2022/b`: B - Snowy Aobayama
-- 2026-10-30 `atcoder/tupc2022/a`: A - Sum Sort
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_o`: O - Triangle
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_n`: N - Go to School
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_l`: L - Taxi of Paken Kingdom
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_j`: J - Stamp
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_i`: I - ×2±1
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_h`: H - Buttons
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_g`: G - Sequence
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_f`: F - Degree
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_e`: E - Goats
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_d`: D - Coprime Shortest Path
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_c`: C - One Half
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_b`: B - Pakencamp
-- 2026-10-30 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_a`: A - Ikaho
-- 2026-10-30 `atcoder/highrate2025-parallel/highrate2025_e`: E - ブースの配置
-- 2026-10-30 `atcoder/highrate2025-parallel/highrate2025_d`: D - みかんの取り合い
-- 2026-10-30 `atcoder/highrate2025-parallel/highrate2025_c`: C - 陣法魔
-- 2026-10-30 `atcoder/highrate2025-parallel/highrate2025_b`: B - 三乗根
-- 2026-10-30 `atcoder/highrate2025-parallel/highrate2025_a`: A - 全完しないと出られない部屋
-- 2026-10-30 `atcoder/abc383/g`: G - Bar Cover
-- 2026-10-30 `atcoder/abc383/f`: F - Diversity
-- 2026-10-30 `atcoder/abc383/e`: E - Sum of Max Matching
-- 2026-10-30 `atcoder/abc383/d`: D - 9 Divisors
-- 2026-10-30 `atcoder/abc383/c`: C - Humidifier 3
-- 2026-10-30 `atcoder/abc383/b`: B - Humidifier 2
-- 2026-10-30 `atcoder/abc383/a`: A - Humidifier 1
