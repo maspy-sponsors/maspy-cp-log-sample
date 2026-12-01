@@ -1,12 +1,59 @@
 # Recent
 
-Latest 475 problems.
+Latest 509 problems.
 Selection rule: all problems added within 30 days of the latest addition, or the latest 100 problems, whichever is larger.
 
 This public list is generated from the full repository and includes only the addition date, problem ID, and problem title.
 Difficulty ratings, favorite ratings, solution tags, and links to solution notes are omitted.
 The complete list is available only in the full repository for eligible paid sponsors.
 
+- 2026-12-01 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_p`: P - Bombard
+- 2026-12-01 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_m`: M - Strong String
+- 2026-12-01 `atcoder/awc0021/e`: E - 畑の水やり計画
+- 2026-12-01 `atcoder/awc0021/d`: D - チェックポイントラリー
+- 2026-12-01 `atcoder/awc0021/c`: C - お得なショッピングモール巡り
+- 2026-12-01 `atcoder/awc0021/b`: B - 奨学金の選考
+- 2026-12-01 `atcoder/awc0021/a`: A - 合格者数の集計
+- 2026-12-01 `atcoder/abc475/g`: G - Has Many Divisors
+- 2026-12-01 `atcoder/abc475/f`: F - Rectangle Filling
+- 2026-12-01 `atcoder/abc475/e`: E - Quiz Competition: Qualifiers
+- 2026-12-01 `atcoder/abc475/d`: D - Alphametic Prime
+- 2026-12-01 `atcoder/abc475/c`: C - Walk the Line
+- 2026-12-01 `atcoder/abc475/b`: B - Change
+- 2026-12-01 `atcoder/abc475/a`: A - mnclr
+- 2026-12-01 `atcoder/abc394/g`: G - Dense Buildings
+- 2026-12-01 `atcoder/abc394/f`: F - Alkane
+- 2026-12-01 `atcoder/abc394/e`: E - Palindromic Shortest Path
+- 2026-12-01 `atcoder/abc394/d`: D - Colorful Bracket Sequence
+- 2026-12-01 `atcoder/abc394/c`: C - Debug
+- 2026-12-01 `atcoder/abc394/b`: B - cat
+- 2026-12-01 `atcoder/abc394/a`: A - 22222
+- 2026-11-30 `atcoder/scpc2026-div3/scpc2026_div3_h`: H - Cramming
+- 2026-11-30 `atcoder/scpc2026-div3/scpc2026_div3_f`: F - SQL
+- 2026-11-30 `atcoder/scpc2026-div3/scpc2026_div3_d`: D - Sushisushi Conveyor Belt Sushi Restaurant
+- 2026-11-30 `atcoder/scpc2026-div3/scpc2026_div3_a`: A - Find the Missing Letter
+- 2026-11-30 `atcoder/scpc2026-div2/scpc2026_div2_k`: K - Cosmic Playground
+- 2026-11-30 `atcoder/scpc2026-div2/scpc2026_div2_j`: J - DETOX
+- 2026-11-30 `atcoder/scpc2026-div2/scpc2026_div2_i`: I - Sum and Difference
+- 2026-11-30 `atcoder/scpc2026-div2/scpc2026_div2_g`: G - SCSC Game
+- 2026-11-30 `atcoder/scpc2026-div2/scpc2026_div2_f`: F - The Kth Smallest Number
+- 2026-11-30 `atcoder/scpc2026-div2/scpc2026_div2_e`: E - Opening Magical Box
+- 2026-11-30 `atcoder/scpc2026-div2/scpc2026_div2_d`: D - Coloring
+- 2026-11-30 `atcoder/scpc2026-div2/scpc2026_div2_c`: C - Rearrangement
+- 2026-11-30 `atcoder/scpc2026-div1/scpc2026_div1_h`: H - SCSC Card Game
+- 2026-11-30 `atcoder/scpc2026-div1/scpc2026_div1_e`: E - I Wanna be The Prism
+- 2026-11-30 `atcoder/awc0020/e`: E - 本棚への配架
+- 2026-11-30 `atcoder/awc0020/d`: D - Wi-Fiスポットの接続
+- 2026-11-30 `atcoder/awc0020/c`: C - 本棚の整理
+- 2026-11-30 `atcoder/awc0020/b`: B - 山頂への登山
+- 2026-11-30 `atcoder/awc0020/a`: A - 水の均等化
+- 2026-11-30 `atcoder/abc405/g`: G - Range Shuffle Query
+- 2026-11-30 `atcoder/abc405/f`: F - Chord Crossing
+- 2026-11-30 `atcoder/abc405/e`: E - Fruit Lineup
+- 2026-11-30 `atcoder/abc405/d`: D - Escape Route
+- 2026-11-30 `atcoder/abc405/c`: C - Sum of Product
+- 2026-11-30 `atcoder/abc405/b`: B - Not All
+- 2026-11-30 `atcoder/abc405/a`: A - Is it rated?
 - 2026-11-29 `atcoder/ycpc2026/j`: J - 숫자 슬라임
 - 2026-11-29 `atcoder/ycpc2026/i`: I - 수열과 쿼리
 - 2026-11-29 `atcoder/ycpc2026/h`: H - 쌀 도둑
@@ -469,16 +516,3 @@ The complete list is available only in the full repository for eligible paid spo
 - 2026-11-02 `atcoder/past24-open/past24_c`: C - コンプリート
 - 2026-11-02 `atcoder/past24-open/past24_b`: B - アメの分配
 - 2026-11-02 `atcoder/past24-open/past24_a`: A - 重心
-- 2026-11-01 `codeforces/121/e`: E. Lucky Array
-- 2026-11-01 `codeforces/121/d`: D. Lucky Segments
-- 2026-11-01 `codeforces/121/c`: C. Lucky Permutation
-- 2026-11-01 `codeforces/121/b`: B. Lucky Transformation
-- 2026-11-01 `codeforces/121/a`: A. Lucky Sum
-- 2026-11-01 `atcoder/nupc2024/p`: P - 偶数けんけん
-- 2026-11-01 `atcoder/nupc2024/i`: I - Eat and Build
-- 2026-11-01 `atcoder/nupc2024/g`: G - Super 累積 XOR
-- 2026-11-01 `atcoder/nupc2024/e`: E - Exponential
-- 2026-11-01 `atcoder/nupc2024/b`: B - おつり
-- 2026-11-01 `atcoder/nupc2024/a`: A - Equalization
-- 2026-10-31 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_r`: R - Maximum Water Flow
-- 2026-10-31 `atcoder/abc457/g`: G - Catch All Apples
