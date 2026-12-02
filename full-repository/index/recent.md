@@ -1,12 +1,46 @@
 # Recent
 
-Latest 509 problems.
+Latest 515 problems.
 Selection rule: all problems added within 30 days of the latest addition, or the latest 100 problems, whichever is larger.
 
 This public list is generated from the full repository and includes only the addition date, problem ID, and problem title.
 Difficulty ratings, favorite ratings, solution tags, and links to solution notes are omitted.
 The complete list is available only in the full repository for eligible paid sponsors.
 
+- 2026-12-02 `atcoder/past18-open/past18_o`: O - 蟻の移動
+- 2026-12-02 `atcoder/past18-open/past18_n`: N - 平面徒競走
+- 2026-12-02 `atcoder/past18-open/past18_m`: M - グループ分け
+- 2026-12-02 `atcoder/past18-open/past18_l`: https://atcoder.jp/contests/past18-open/tasks/past18_l
+- 2026-12-02 `atcoder/past18-open/past18_k`: K - 2で割り切れる回数
+- 2026-12-02 `atcoder/past18-open/past18_j`: J - 反転ゲーム
+- 2026-12-02 `atcoder/past18-open/past18_i`: I - 改行コード
+- 2026-12-02 `atcoder/past18-open/past18_h`: H - Cを探せ！
+- 2026-12-02 `atcoder/past18-open/past18_g`: G - 二回の交換
+- 2026-12-02 `atcoder/past18-open/past18_f`: F - インタプリタをつくろう
+- 2026-12-02 `atcoder/past18-open/past18_e`: E - 共通部分
+- 2026-12-02 `atcoder/past18-open/past18_d`: D - 大乱闘
+- 2026-12-02 `atcoder/past18-open/past18_c`: C - 信号
+- 2026-12-02 `atcoder/past18-open/past18_b`: B - レーティング
+- 2026-12-02 `atcoder/past18-open/past18_a`: A - 粗大ゴミ
+- 2026-12-02 `atcoder/awc0022/e`: E - 配達ドライバーの巡回
+- 2026-12-02 `atcoder/awc0022/d`: D - 電球パネルの一斉制御
+- 2026-12-02 `atcoder/awc0022/c`: C - 道路の穴ぼこ調査
+- 2026-12-02 `atcoder/awc0022/b`: B - テストの目標点
+- 2026-12-02 `atcoder/awc0022/a`: A - バッテリー残量と充電器の到着
+- 2026-12-02 `atcoder/abc481/g`: G - Half-Baked
+- 2026-12-02 `atcoder/abc481/f`: F - Evil Shortest Path
+- 2026-12-02 `atcoder/abc481/e`: E - Most Brilliant Starry Sky
+- 2026-12-02 `atcoder/abc481/d`: D - Autopilot
+- 2026-12-02 `atcoder/abc481/c`: https://atcoder.jp/contests/abc481/tasks/abc481_c
+- 2026-12-02 `atcoder/abc481/b`: B - Polyline
+- 2026-12-02 `atcoder/abc481/a`: A - Digits of A+B
+- 2026-12-02 `atcoder/abc452/g`: G - 221 Substring
+- 2026-12-02 `atcoder/abc452/f`: F - Interval Inversion Count
+- 2026-12-02 `atcoder/abc452/e`: E - You WILL Like Sigma Problem
+- 2026-12-02 `atcoder/abc452/d`: D - No-Subsequence Substring
+- 2026-12-02 `atcoder/abc452/c`: C - Fishbones
+- 2026-12-02 `atcoder/abc452/b`: https://atcoder.jp/contests/abc452/tasks/abc452_b
+- 2026-12-02 `atcoder/abc452/a`: A - Gothec
 - 2026-12-01 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_p`: P - Bombard
 - 2026-12-01 `atcoder/pakencamp-2024-day1/pakencamp_2024_day1_m`: M - Strong String
 - 2026-12-01 `atcoder/awc0021/e`: E - 畑の水やり計画
@@ -488,31 +522,3 @@ The complete list is available only in the full repository for eligible paid spo
 - 2026-11-03 `atcoder/abc438/c`: C - 1D puyopuyo
 - 2026-11-03 `atcoder/abc438/b`: B - Substring 2
 - 2026-11-03 `atcoder/abc438/a`: A - First Contest of the Year
-- 2026-11-02 `repovive/30/e`: 30E. Hidden Edges
-- 2026-11-02 `repovive/30/d`: 30D. Stable Hooks
-- 2026-11-02 `repovive/30/c`: 30C. Ancient Columns
-- 2026-11-02 `repovive/30/b`: 30B. Watering Schedule
-- 2026-11-02 `repovive/30/a`: 30A. Monochrome Boxes
-- 2026-11-02 `codeforces/1078/e`: E. Negative Time Summation
-- 2026-11-02 `codeforces/1078/d`: D. Chattering
-- 2026-11-02 `codeforces/1078/c`: C. Vasya and Maximum Matching
-- 2026-11-02 `codeforces/1078/b`: B. The Unbearable Lightness of Weights
-- 2026-11-02 `codeforces/1078/a`: A. Barcelonian Distance
-- 2026-11-02 `codeforces/261/e`: E. Maxim and Calculator
-- 2026-11-02 `codeforces/261/d`: D. Maxim and Increasing Subsequence
-- 2026-11-02 `codeforces/261/c`: C. Maxim and Matrix
-- 2026-11-02 `codeforces/261/b`: B. Maxim and Restaurant
-- 2026-11-02 `codeforces/261/a`: A. Maxim and Discounts
-- 2026-11-02 `atcoder/past24-open/past24_m`: M - 挿入と削除
-- 2026-11-02 `atcoder/past24-open/past24_l`: L - 最小全域木
-- 2026-11-02 `atcoder/past24-open/past24_k`: K - 球拾い
-- 2026-11-02 `atcoder/past24-open/past24_j`: J - 等距離三角形
-- 2026-11-02 `atcoder/past24-open/past24_i`: I - カットオフ
-- 2026-11-02 `atcoder/past24-open/past24_h`: H - 正方形の集合体
-- 2026-11-02 `atcoder/past24-open/past24_g`: G - 行や列の交換
-- 2026-11-02 `atcoder/past24-open/past24_f`: F - 累計数
-- 2026-11-02 `atcoder/past24-open/past24_e`: E - 1つだけ
-- 2026-11-02 `atcoder/past24-open/past24_d`: D - 画像の縮小
-- 2026-11-02 `atcoder/past24-open/past24_c`: C - コンプリート
-- 2026-11-02 `atcoder/past24-open/past24_b`: B - アメの分配
-- 2026-11-02 `atcoder/past24-open/past24_a`: A - 重心
