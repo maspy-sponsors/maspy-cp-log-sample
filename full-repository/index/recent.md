@@ -1,12 +1,26 @@
 # Recent
 
-Latest 515 problems.
+Latest 502 problems.
 Selection rule: all problems added within 30 days of the latest addition, or the latest 100 problems, whichever is larger.
 
 This public list is generated from the full repository and includes only the addition date, problem ID, and problem title.
 Difficulty ratings, favorite ratings, solution tags, and links to solution notes are omitted.
 The complete list is available only in the full repository for eligible paid sponsors.
 
+- 2026-12-04 `atcoder/abc478/g`: G - Division Point Hull
+- 2026-12-04 `atcoder/abc478/f`: F - Min-First Search
+- 2026-12-04 `atcoder/abc478/e`: E - lt and le
+- 2026-12-04 `atcoder/abc478/d`: D - Range Set Insertion Query
+- 2026-12-04 `atcoder/abc478/c`: C - Sort Subarray
+- 2026-12-04 `atcoder/abc478/b`: B - Topping
+- 2026-12-04 `atcoder/abc478/a`: A - Grapes
+- 2026-12-04 `atcoder/abc413/g`: G - Big Banned Grid
+- 2026-12-04 `atcoder/abc413/f`: F - No Passage
+- 2026-12-04 `atcoder/abc413/e`: E - Reverse 2^i
+- 2026-12-04 `atcoder/abc413/d`: D - Make Geometric Sequence
+- 2026-12-04 `atcoder/abc413/c`: C - Large Queue
+- 2026-12-04 `atcoder/abc413/b`: B - cat 2
+- 2026-12-04 `atcoder/abc413/a`: A - Content Too Large
 - 2026-12-02 `atcoder/past18-open/past18_o`: O - 蟻の移動
 - 2026-12-02 `atcoder/past18-open/past18_n`: N - 平面徒競走
 - 2026-12-02 `atcoder/past18-open/past18_m`: M - グループ分け
@@ -495,30 +509,3 @@ The complete list is available only in the full repository for eligible paid spo
 - 2026-11-05 `codeforces/2283/c`: C. Big XOR
 - 2026-11-05 `codeforces/2283/b`: B. Rhythmic String
 - 2026-11-05 `codeforces/2283/a`: A. Numbers on the Board
-- 2026-11-04 `qoj/4207/21379`: B. Best Trades Again
-- 2026-11-04 `qoj/4207/20715`: A. All the Trades Are the Best
-- 2026-11-03 `codeforces/180/f`: F. Mathematical Analysis Rocks!
-- 2026-11-03 `codeforces/180/e`: E. Cubes
-- 2026-11-03 `codeforces/180/d`: D. Name
-- 2026-11-03 `codeforces/180/c`: C. Letter
-- 2026-11-03 `codeforces/180/b`: B. Divisibility Rules
-- 2026-11-03 `codeforces/180/a`: A. Defragmentation
-- 2026-11-03 `codeforces/108/e`: E. Arrangement
-- 2026-11-03 `codeforces/108/d`: D. Basketball Team
-- 2026-11-03 `codeforces/108/c`: C. Dorm Water Supply
-- 2026-11-03 `codeforces/108/b`: B. Datatypes
-- 2026-11-03 `codeforces/108/a`: A. Palindromic Times
-- 2026-11-03 `atcoder/guildfes-2026-final/guildfes_2026_final_g`: G - EGFグリッド
-- 2026-11-03 `atcoder/guildfes-2026-final/guildfes_2026_final_f`: F - EGFパス
-- 2026-11-03 `atcoder/guildfes-2026-final/guildfes_2026_final_e`: E - EGFクエリ
-- 2026-11-03 `atcoder/guildfes-2026-final/guildfes_2026_final_d`: D - EGFイニシャル
-- 2026-11-03 `atcoder/guildfes-2026-final/guildfes_2026_final_c`: C - EGFカウント
-- 2026-11-03 `atcoder/guildfes-2026-final/guildfes_2026_final_b`: B - EGF置換
-- 2026-11-03 `atcoder/guildfes-2026-final/guildfes_2026_final_a`: A - EGFスワップ
-- 2026-11-03 `atcoder/abc438/g`: G - Sum of Min
-- 2026-11-03 `atcoder/abc438/f`: F - Sum of Mex
-- 2026-11-03 `atcoder/abc438/e`: E - Heavy Buckets
-- 2026-11-03 `atcoder/abc438/d`: D - Tail of Snake
-- 2026-11-03 `atcoder/abc438/c`: C - 1D puyopuyo
-- 2026-11-03 `atcoder/abc438/b`: B - Substring 2
-- 2026-11-03 `atcoder/abc438/a`: A - First Contest of the Year
