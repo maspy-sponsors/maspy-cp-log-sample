@@ -7,6 +7,13 @@ This public list is generated from the full repository and includes only the add
 Difficulty ratings, favorite ratings, solution tags, and links to solution notes are omitted.
 The complete list is available only in the full repository for eligible paid sponsors.
 
+- 2026-12-05 `atcoder/abc487/g`: G - D///v///s///ble
+- 2026-12-05 `atcoder/abc487/f`: F - Uninchet
+- 2026-12-05 `atcoder/abc487/e`: E - D//v//sible
+- 2026-12-05 `atcoder/abc487/d`: D - Two stamps
+- 2026-12-05 `atcoder/abc487/c`: C - Melonpan
+- 2026-12-05 `atcoder/abc487/b`: B - D/vided by 2
+- 2026-12-05 `atcoder/abc487/a`: A - Inch
 - 2026-12-04 `atcoder/abc478/g`: G - Division Point Hull
 - 2026-12-04 `atcoder/abc478/f`: F - Min-First Search
 - 2026-12-04 `atcoder/abc478/e`: E - lt and le
@@ -502,10 +509,3 @@ The complete list is available only in the full repository for eligible paid spo
 - 2026-11-06 `codeforces/1470/b`: B. Strange Definition
 - 2026-11-06 `codeforces/1470/a`: A. Strange Birthday Party
 - 2026-11-06 `atcoder/joisc2018/j`: J - 飴 (Candies)
-- 2026-11-05 `codeforces/2283/g`: G. Order Statistics on the Graph
-- 2026-11-05 `codeforces/2283/f`: F. Minimize the Graph
-- 2026-11-05 `codeforces/2283/e`: E. Partition of a Binary String
-- 2026-11-05 `codeforces/2283/d`: D. Black, Gray and White
-- 2026-11-05 `codeforces/2283/c`: C. Big XOR
-- 2026-11-05 `codeforces/2283/b`: B. Rhythmic String
-- 2026-11-05 `codeforces/2283/a`: A. Numbers on the Board

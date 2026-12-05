@@ -1,10 +1,10 @@
 # Stats
 
-- problems: 2449
-- tagged problems: 1431
-- difficulty entries: 2449
-- contests/sites: 375
-- AI translations: 2449 / 2449
+- problems: 2456
+- tagged problems: 1434
+- difficulty entries: 2456
+- contests/sites: 376
+- AI translations: 2456 / 2456
 - stale AI translations: 0
 
 ## Monthly additions
@@ -19,16 +19,16 @@ Based on `logged_at` in `memo.md`.
 | 2026-09 | 369 | 1607 |
 | 2026-10 | 274 | 1881 |
 | 2026-11 | 499 | 2380 |
-| 2026-12 | 69 | 2449 |
+| 2026-12 | 76 | 2456 |
 
 ## Difficulty distribution
 
 | difficulty | problems |
 |---:|---:|
-| D1 | 324 |
-| D2 | 468 |
-| D3 | 606 |
-| D4 | 472 |
+| D1 | 325 |
+| D2 | 470 |
+| D3 | 609 |
+| D4 | 473 |
 | D5 | 321 |
 | D6 | 144 |
 | D7 | 77 |
@@ -41,7 +41,7 @@ Based on `logged_at` in `memo.md`.
 
 | favorite | problems |
 |---:|---:|
-| F0 | 2268 |
+| F0 | 2275 |
 | F1 | 135 |
 | F2 | 33 |
 | F3 | 13 |
