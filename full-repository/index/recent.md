@@ -1,12 +1,62 @@
 # Recent
 
-Latest 502 problems.
+Latest 538 problems.
 Selection rule: all problems added within 30 days of the latest addition, or the latest 100 problems, whichever is larger.
 
 This public list is generated from the full repository and includes only the addition date, problem ID, and problem title.
 Difficulty ratings, favorite ratings, solution tags, and links to solution notes are omitted.
 The complete list is available only in the full repository for eligible paid sponsors.
 
+- 2026-12-07 `atcoder/awc0025/e`: E - 本棚の整理
+- 2026-12-07 `atcoder/awc0025/d`: D - 星座観測ツアー
+- 2026-12-07 `atcoder/awc0025/c`: C - 教室のエアコン配備
+- 2026-12-07 `atcoder/awc0025/b`: B - 倉庫の点検ロボット
+- 2026-12-07 `atcoder/awc0025/a`: A - 合格ライン
+- 2026-12-07 `atcoder/abc485/g`: G - Similar Adjacent Subarrays
+- 2026-12-07 `atcoder/abc485/f`: F - Big Bridge
+- 2026-12-07 `atcoder/abc485/e`: E - Colorful Route
+- 2026-12-07 `atcoder/abc485/d`: D - ABC|ABC|ABC
+- 2026-12-07 `atcoder/abc485/c`: C - Different Neighbor
+- 2026-12-07 `atcoder/abc485/b`: B - Faucets and Drains
+- 2026-12-07 `atcoder/abc485/a`: A - Same Side
+- 2026-12-06 `atcoder/awc0208/e`: E - 最短の棒が二本ある区間
+- 2026-12-06 `atcoder/awc0208/d`: D - 保冷庫を運び出す順番
+- 2026-12-06 `atcoder/awc0208/c`: C - ドラフト会議
+- 2026-12-06 `atcoder/awc0208/b`: B - 伯爵の金庫
+- 2026-12-06 `atcoder/awc0208/a`: A - サービス券
+- 2026-12-06 `atcoder/awc0207/e`: E - 上下に跳ぶ展示順
+- 2026-12-06 `atcoder/awc0207/d`: D - 接続規格と変換器
+- 2026-12-06 `atcoder/awc0207/c`: C - 花壇の植え替え
+- 2026-12-06 `atcoder/awc0207/b`: B - 筋トレの目標達成
+- 2026-12-06 `atcoder/awc0207/a`: A - 羊の数え直し
+- 2026-12-06 `atcoder/awc0024/e`: E - 材料を使ってロープを作る
+- 2026-12-06 `atcoder/awc0024/d`: D - 蛍光ペンでマーキング
+- 2026-12-06 `atcoder/awc0024/c`: C - ユニークな座席
+- 2026-12-06 `atcoder/awc0024/b`: B - 噂の広がり
+- 2026-12-06 `atcoder/awc0024/a`: A - テストの点数比較
+- 2026-12-06 `atcoder/awc0023/e`: E - エレベーターの運搬
+- 2026-12-06 `atcoder/awc0023/d`: D - 荷物の配達
+- 2026-12-06 `atcoder/awc0023/c`: C - 工場見学ツアー
+- 2026-12-06 `atcoder/awc0023/b`: B - バスツアー
+- 2026-12-06 `atcoder/awc0023/a`: A - 料理人の休憩
+- 2026-12-06 `atcoder/awc0001/e`: E - 気温の変動幅
+- 2026-12-06 `atcoder/awc0001/d`: D - 街道の商人
+- 2026-12-06 `atcoder/awc0001/c`: C - 割引クーポン
+- 2026-12-06 `atcoder/awc0001/b`: B - 試験の合格者
+- 2026-12-06 `atcoder/awc0001/a`: A - バクテリアの増殖実験
+- 2026-12-06 `atcoder/abc479/g`: G - Tuning
+- 2026-12-06 `atcoder/abc479/f`: F - Narrow Passage
+- 2026-12-06 `atcoder/abc479/e`: E - Cut and Add
+- 2026-12-06 `atcoder/abc479/d`: D - Back and Forth Distance
+- 2026-12-06 `atcoder/abc479/c`: C - Bento Packing
+- 2026-12-06 `atcoder/abc479/b`: B - Longest Rainy Streak
+- 2026-12-06 `atcoder/abc479/a`: A - Odd Index Sum
+- 2026-12-06 `atcoder/abc463/g`: G - Random Walk Distance
+- 2026-12-06 `atcoder/abc463/f`: F - Senshuraku
+- 2026-12-06 `atcoder/abc463/d`: D - Maximize the Gap
+- 2026-12-06 `atcoder/abc463/c`: C - Tallest at the Moment
+- 2026-12-06 `atcoder/abc463/b`: B - Train Reservation
+- 2026-12-06 `atcoder/abc463/a`: A - 16:9
 - 2026-12-05 `atcoder/abc487/g`: G - D///v///s///ble
 - 2026-12-05 `atcoder/abc487/f`: F - Uninchet
 - 2026-12-05 `atcoder/abc487/e`: E - D//v//sible
@@ -495,17 +545,3 @@ The complete list is available only in the full repository for eligible paid spo
 - 2026-11-08 `atcoder/bogosortcontest_div2/c`: C - tatesoto string
 - 2026-11-08 `atcoder/bogosortcontest_div2/b`: B - Erase Mountain
 - 2026-11-08 `atcoder/bogosortcontest_div2/a`: A - Help bogosort
-- 2026-11-07 `codeforces/2284/f`: F. Fun Times
-- 2026-11-07 `codeforces/2284/e`: E. My Mind Is Going
-- 2026-11-07 `codeforces/2284/d`: D. The Theorem of Two Cans
-- 2026-11-07 `codeforces/2284/c2`: C2. Disgusting + GCD (Checker Version)
-- 2026-11-07 `codeforces/2284/c1`: C1. Disgusting + GCD (Constructive Version)
-- 2026-11-07 `codeforces/2284/b`: B. Introduction to the Niche Internet
-- 2026-11-07 `codeforces/2284/a2`: A2. 15K4JR3B (Hard Version)
-- 2026-11-06 `codeforces/1470/f`: F. Strange Covering
-- 2026-11-06 `codeforces/1470/e`: E. Strange Permutation
-- 2026-11-06 `codeforces/1470/d`: D. Strange Housing
-- 2026-11-06 `codeforces/1470/c`: C. Strange Shuffle
-- 2026-11-06 `codeforces/1470/b`: B. Strange Definition
-- 2026-11-06 `codeforces/1470/a`: A. Strange Birthday Party
-- 2026-11-06 `atcoder/joisc2018/j`: J - 飴 (Candies)
