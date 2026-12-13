@@ -1,12 +1,19 @@
 # Recent
 
-Latest 538 problems.
+Latest 474 problems.
 Selection rule: all problems added within 30 days of the latest addition, or the latest 100 problems, whichever is larger.
 
 This public list is generated from the full repository and includes only the addition date, problem ID, and problem title.
 Difficulty ratings, favorite ratings, solution tags, and links to solution notes are omitted.
 The complete list is available only in the full repository for eligible paid sponsors.
 
+- 2026-12-13 `atcoder/abc488/g`: G - Simple Math ?
+- 2026-12-13 `atcoder/abc488/f`: F - Visible Numbers
+- 2026-12-13 `atcoder/abc488/e`: E - High Average Segments
+- 2026-12-13 `atcoder/abc488/d`: D - Moving Rooms
+- 2026-12-13 `atcoder/abc488/c`: C - Swap to Gather 2
+- 2026-12-13 `atcoder/abc488/b`: B - Abstract
+- 2026-12-13 `atcoder/abc488/a`: A - AB
 - 2026-12-07 `atcoder/awc0025/e`: E - 本棚の整理
 - 2026-12-07 `atcoder/awc0025/d`: D - 星座観測ツアー
 - 2026-12-07 `atcoder/awc0025/c`: C - 教室のエアコン配備
@@ -474,74 +481,3 @@ The complete list is available only in the full repository for eligible paid spo
 - 2026-11-14 `codeforces/223/c`: C. Partial Sums
 - 2026-11-14 `codeforces/223/b`: B. Two Strings
 - 2026-11-14 `codeforces/223/a`: A. Bracket Sequence
-- 2026-11-13 `qoj/3426/17263`: D. Detecting the Missing Ship
-- 2026-11-13 `codeforces/2290/h`: H. Extra Road
-- 2026-11-13 `codeforces/2290/g2`: G2. Lakeside Trail (Hard Version)
-- 2026-11-13 `codeforces/2290/f`: F. Value Counters
-- 2026-11-13 `codeforces/2290/e`: E. Avalanche
-- 2026-11-13 `codeforces/2290/d`: D. Letters Down
-- 2026-11-13 `codeforces/2290/c`: C. Books on a Shelf
-- 2026-11-13 `codeforces/2290/b`: B. Stubborn Pen
-- 2026-11-13 `codeforces/2290/a`: A. Three Piles
-- 2026-11-13 `codeforces/1188/e`: E. Problem from Red Panda
-- 2026-11-13 `codeforces/1188/d`: D. Make Equal
-- 2026-11-13 `codeforces/1188/c`: C. Array Beauty
-- 2026-11-13 `codeforces/1188/b`: B. Count Pairs
-- 2026-11-13 `codeforces/1188/a2`: A2. Add on a Tree: Revolution
-- 2026-11-13 `codeforces/363/e`: E. Two Circles
-- 2026-11-13 `codeforces/363/d`: D. Renting Bikes
-- 2026-11-13 `codeforces/363/c`: C. Fixing Typos
-- 2026-11-13 `codeforces/363/b`: B. Fence
-- 2026-11-13 `codeforces/363/a`: A. Soroban
-- 2026-11-13 `codeforces/22/e`: E. Scheme
-- 2026-11-13 `codeforces/22/d`: D. Segments
-- 2026-11-13 `codeforces/22/c`: C. System Administrator
-- 2026-11-13 `codeforces/22/b`: B. Bargaining Table
-- 2026-11-13 `codeforces/22/a`: A. Second Order Statistics
-- 2026-11-13 `codeforces/6/e`: E. Exposition
-- 2026-11-13 `codeforces/6/d`: D. Lizards and Basements 2
-- 2026-11-13 `codeforces/6/c`: C. Alice, Bob and Chocolate
-- 2026-11-13 `codeforces/6/b`: B. President's Office
-- 2026-11-13 `codeforces/6/a`: A. Triangle
-- 2026-11-13 `atcoder/abc429/g`: https://atcoder.jp/contests/abc429/tasks/abc429_g
-- 2026-11-13 `atcoder/abc429/f`: F - Shortest Path Query
-- 2026-11-13 `atcoder/abc429/e`: E - Hit and Away
-- 2026-11-13 `atcoder/abc429/d`: D - On AtCoder Conference
-- 2026-11-13 `atcoder/abc429/c`: C - Odd One Subsequence
-- 2026-11-13 `atcoder/abc429/b`: B - N - 1
-- 2026-11-13 `atcoder/abc429/a`: A - Too Many Requests
-- 2026-11-12 `codeforces/1313/e`: E. Concatenation with intersection
-- 2026-11-12 `codeforces/1313/d`: D. Happy New Year
-- 2026-11-12 `codeforces/1313/c2`: C2. Skyscrapers (hard version)
-- 2026-11-12 `codeforces/1313/b`: B. Different Rules
-- 2026-11-12 `codeforces/1313/a`: A. Fast Food Restaurant
-- 2026-11-12 `codeforces/306/d`: D. Polygon
-- 2026-11-12 `codeforces/306/c`: C. White, Black and White Again
-- 2026-11-12 `codeforces/306/b`: B. Optimizer
-- 2026-11-12 `codeforces/306/a`: A. Candies
-- 2026-11-12 `codeforces/44/j`: J. Triminoes
-- 2026-11-12 `codeforces/44/i`: I. Toys
-- 2026-11-12 `codeforces/44/h`: H. Phone Number
-- 2026-11-12 `codeforces/44/g`: G. Shooting Gallery
-- 2026-11-12 `codeforces/44/f`: F. BerPaint
-- 2026-11-12 `codeforces/44/e`: E. Anfisa the Monkey
-- 2026-11-12 `codeforces/44/d`: D. Hyperdrive
-- 2026-11-12 `codeforces/44/c`: C. Holidays
-- 2026-11-12 `codeforces/44/b`: B. Cola
-- 2026-11-12 `codeforces/44/a`: A. Indian Summer
-- 2026-11-12 `atcoder/tupc2024/r`: R - Bracket Game
-- 2026-11-12 `atcoder/tupc2024/q`: Q - Make Intervals Disjoint
-- 2026-11-12 `atcoder/tupc2024/p`: P - Adjacent Reset
-- 2026-11-12 `atcoder/codequeen2026-final-public/codequeen2026_h`: H - 迷子の森
-- 2026-11-12 `atcoder/agc079/a`: A - Tree Contraction Sequence
-- 2026-11-12 `atcoder/abc424/g`: G - Set list
-- 2026-11-12 `atcoder/abc424/f`: F - Adding Chords
-- 2026-11-12 `atcoder/abc424/e`: E - Cut in Half
-- 2026-11-12 `atcoder/abc424/d`: D - 2x2 Erasing 2
-- 2026-11-12 `atcoder/abc424/c`: C - New Skill Acquired
-- 2026-11-12 `atcoder/abc424/b`: B - Perfect
-- 2026-11-12 `atcoder/abc424/a`: A - Isosceles
-- 2026-11-09 `atcoder/agc079/c`: C - Sort by Queue and Reverse
-- 2026-11-08 `atcoder/bogosortcontest_div2/c`: C - tatesoto string
-- 2026-11-08 `atcoder/bogosortcontest_div2/b`: B - Erase Mountain
-- 2026-11-08 `atcoder/bogosortcontest_div2/a`: A - Help bogosort
