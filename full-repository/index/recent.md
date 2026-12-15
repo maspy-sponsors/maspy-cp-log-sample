@@ -1,12 +1,14 @@
 # Recent
 
-Latest 474 problems.
+Latest 406 problems.
 Selection rule: all problems added within 30 days of the latest addition, or the latest 100 problems, whichever is larger.
 
 This public list is generated from the full repository and includes only the addition date, problem ID, and problem title.
 Difficulty ratings, favorite ratings, solution tags, and links to solution notes are omitted.
 The complete list is available only in the full repository for eligible paid sponsors.
 
+- 2026-12-16 `codeforces/2297/f`: F. Left Right, Right Left...
+- 2026-12-16 `codeforces/2297/e`: E. Array Generator
 - 2026-12-13 `atcoder/abc488/g`: G - Simple Math ?
 - 2026-12-13 `atcoder/abc488/f`: F - Visible Numbers
 - 2026-12-13 `atcoder/abc488/e`: E - High Average Segments
@@ -411,73 +413,3 @@ The complete list is available only in the full repository for eligible paid spo
 - 2026-11-17 `atcoder/awc0045/c`: C - 水やり当番
 - 2026-11-17 `atcoder/awc0045/b`: B - 本棚の並び順
 - 2026-11-17 `atcoder/awc0045/a`: A - イベント払い戻し
-- 2026-11-16 `codeforces/2285/f`: F. Mooclear Reactor 3
-- 2026-11-16 `codeforces/2285/e`: E. Arithmetic Subarray
-- 2026-11-16 `codeforces/2285/d`: D. Reverse Partition
-- 2026-11-16 `codeforces/2285/c`: C. Max Substitution
-- 2026-11-16 `codeforces/2285/b`: B. Diverse String
-- 2026-11-16 `codeforces/2285/a`: A. Composite Permutation
-- 2026-11-16 `codeforces/2163/e`: E. Plegma
-- 2026-11-16 `codeforces/2163/d2`: D2. Diadrash (Hard Version)
-- 2026-11-16 `codeforces/2163/c`: C. Monopati
-- 2026-11-16 `codeforces/2163/b`: B. Siga ta Kymata
-- 2026-11-16 `codeforces/2163/a`: A. Souvlaki VS. Kalamaki
-- 2026-11-16 `codeforces/1446/d2`: D2. Frequency Problem (Hard Version)
-- 2026-11-16 `codeforces/1446/c`: C. Xor Tree
-- 2026-11-16 `codeforces/1446/b`: B. Catching Cheaters
-- 2026-11-16 `codeforces/1446/a`: A. Knapsack
-- 2026-11-15 `codeforces/1344/f`: F. Piet's Palette
-- 2026-11-15 `codeforces/1344/e`: E. Train Tracks
-- 2026-11-15 `codeforces/1344/d`: D. Résumé Review
-- 2026-11-15 `codeforces/1344/c`: C. Quantifier Question
-- 2026-11-15 `codeforces/1344/b`: B. Monopole Magnets
-- 2026-11-15 `codeforces/1344/a`: A. Hilbert's Hotel
-- 2026-11-15 `codeforces/329/e`: E. Evil
-- 2026-11-15 `codeforces/329/d`: D. The Evil Temple and the Moving Rocks
-- 2026-11-15 `codeforces/329/c`: C. Graph Reconstruction
-- 2026-11-15 `codeforces/329/b`: B. Biridian Forest
-- 2026-11-15 `codeforces/329/a`: A. Purification
-- 2026-11-15 `atcoder/past20-open/past20_o`: O - 超過クエリ
-- 2026-11-15 `atcoder/past20-open/past20_n`: N - パワーアップ
-- 2026-11-15 `atcoder/past20-open/past20_m`: M - 結合の中央値
-- 2026-11-15 `atcoder/past20-open/past20_l`: L - 直径のペア
-- 2026-11-15 `atcoder/past20-open/past20_k`: K - 良いグリッド
-- 2026-11-15 `atcoder/past20-open/past20_j`: J - グリッドの禁止パターン
-- 2026-11-15 `atcoder/past20-open/past20_i`: I - 入れ替えパズル
-- 2026-11-15 `atcoder/past20-open/past20_h`: H - 温度管理
-- 2026-11-15 `atcoder/past20-open/past20_g`: G - ご飯とパン
-- 2026-11-15 `atcoder/past20-open/past20_f`: F - 試験の結果
-- 2026-11-15 `atcoder/past20-open/past20_e`: E - リンゴ集め
-- 2026-11-15 `atcoder/past20-open/past20_d`: D - 回転した v
-- 2026-11-15 `atcoder/past20-open/past20_c`: C - XX反転
-- 2026-11-15 `atcoder/past20-open/past20_b`: B - 電車の乗り換え
-- 2026-11-15 `atcoder/past20-open/past20_a`: A - ドルと円の比較
-- 2026-11-15 `atcoder/joi2027yo1b/joi2027_yo1b_f`: https://atcoder.jp/contests/joi2027yo1b/tasks/joi2027_yo1b_f
-- 2026-11-15 `atcoder/joi2027yo1b/joi2027_yo1b_e`: E - 文字列を探せ (Find The String)
-- 2026-11-15 `atcoder/joi2027yo1b/joi2027_yo1b_d`: D - ペア (Pairs)
-- 2026-11-15 `atcoder/joi2027yo1b/joi2027_yo1b_b`: B - けんけんぱ (KenKenPa)
-- 2026-11-15 `atcoder/joi2027yo1b/joi2027_yo1b_a`: A - かるた (Karuta)
-- 2026-11-15 `atcoder/awc0004/e`: E - 区間の合計
-- 2026-11-15 `atcoder/awc0004/d`: D - 駐車場の割り当て
-- 2026-11-15 `atcoder/awc0004/c`: C - 温度調整の最小コスト
-- 2026-11-15 `atcoder/awc0004/b`: B - バッテリー残量
-- 2026-11-15 `atcoder/awc0004/a`: A - 出発までの準備
-- 2026-11-15 `atcoder/awc0003/e`: E - 荷物の配送トラック
-- 2026-11-15 `atcoder/awc0003/d`: D - 連続練習日数
-- 2026-11-15 `atcoder/awc0003/c`: C - 特売セールの選択
-- 2026-11-15 `atcoder/awc0003/b`: B - 握手の列
-- 2026-11-15 `atcoder/awc0003/a`: A - 商品の品質評価
-- 2026-11-15 `atcoder/abc473/e`: E - K-Divisible Subarrays
-- 2026-11-15 `atcoder/abc473/d`: D - Coefficient Stair
-- 2026-11-15 `atcoder/abc379/g`: G - Count Grid 3-coloring
-- 2026-11-15 `atcoder/abc379/f`: F - Buildings 2
-- 2026-11-15 `atcoder/abc379/e`: E - Sum of All Substrings
-- 2026-11-15 `atcoder/abc379/d`: D - Home Garden
-- 2026-11-15 `atcoder/abc379/c`: C - Sowing Stones
-- 2026-11-15 `atcoder/abc379/b`: B - Strawberries
-- 2026-11-15 `atcoder/abc379/a`: A - Cyclic
-- 2026-11-14 `codeforces/223/e`: E. Planar Graph
-- 2026-11-14 `codeforces/223/d`: D. Spider
-- 2026-11-14 `codeforces/223/c`: C. Partial Sums
-- 2026-11-14 `codeforces/223/b`: B. Two Strings
-- 2026-11-14 `codeforces/223/a`: A. Bracket Sequence
